@@ -1,5 +1,6 @@
 Welcome to the JobSearchProject wiki!
 <br>
+<br>
 <strong> INTRODUCTION </strong>
 <br>
 The JobSearch project is developed for the final presentation of the course "Tools & Environment for Software Development".
