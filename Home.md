@@ -55,11 +55,12 @@ The project is about <strong> job searching </strong>. Users can visit the websi
 
 **2. Content**
 - A form that contains input field for user to enter title in order to search, a drop down list for city, a drop down list for level, and a button to search.
-- A container that displays the list of available jobs. The information of each job is inside a container, that includes: due date, company's logo, company's name, position, location, and salary.
+- A container that displays the list of available jobs. The information of each job is inside a container, that includes: due date, company's logo, company's name, position, city, and salary.
 
 **JOB DETAILS PAGE**
 
 **1. Header/Footer: Same as Homepage**
 
 **2. Content**
-- 
+- A container with the summarized information of the job: Company's logo, company's name, position, level, city, and salary.
+- A container with the details information of the job: address, job's requirements, and job's description.
