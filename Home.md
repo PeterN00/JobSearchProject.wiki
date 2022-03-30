@@ -1,8 +1,8 @@
 Welcome to the JobSearchProject wiki!
 ## INTRODUCTION
-The JobSearch project is developed for the final presentation of the "Tools & Environment for Software Development" course.
+The JobSearch project is developed for the final presentation of the _Tools & Environment for Software Development_ course.
 
-This project is developed by a group of three members from 18DTHQA2 in Ho Chi Minh Hutech University of Technology:
+This project is developed by a group of three members from _18DTHQA2_ in _Ho Chi Minh Hutech University of Technology_:
 - <strong> Nguyễn Tấn Phúc</strong> - 1811063087
 - <strong> Ngô Minh Khỏe</strong> - 1811062612
 - <strong> Nguyễn TIến Đạt</strong> - 1811062910
