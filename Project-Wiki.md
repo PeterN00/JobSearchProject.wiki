@@ -1,6 +1,5 @@
 Welcome to the JobSearchProject wiki!
-<br>
-<br>
+<br><br>
 **INTRODUCTION**
 <br>
 The JobSearch project is developed for the final presentation of the course "Tools & Environment for Software Development".
@@ -9,4 +8,8 @@ The JobSearch project is developed for the final presentation of the course "Too
 - <strong> Ngô Minh Khỏe</strong> - 1811062612
 - <strong> Nguyễn TIến Đạt</strong> - 1811062910 
 <br>
-The project is about <strong> job searching </strong>. Users can visit the website to search for jobs.
+The project is about <strong> job searching </strong>. Users can visit the website to search for jobs that are suitable for them.
+<br><br>
+**REQUIREMENTS**
+<br>
+**Employee**
