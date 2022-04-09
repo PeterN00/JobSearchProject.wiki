@@ -1,4 +1,5 @@
 Welcome to the JobSearchProject wiki!
+<a href="https://phucnguyentestsite.atlassian.net/jira/software/projects/JOB/boards/2/reports/burndown">Jira</a>
 ## INTRODUCTION
 The JobSearch project is developed for the final presentation of the _Tools & Environment for Software Development_ course.
 
