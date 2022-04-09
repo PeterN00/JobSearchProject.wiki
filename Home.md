@@ -1,5 +1,8 @@
 Welcome to the JobSearchProject wiki!
+
 <a href="https://phucnguyentestsite.atlassian.net/jira/software/projects/JOB/boards/2/reports/burndown">Jira</a>
+
+<a href="https://www.figma.com/file/c5UUZwo1N7T2bjZqIrdXyP/JobSearchProject?node-id=0%3A1">Figma Mock-up</a>
 ## INTRODUCTION
 The JobSearch project is developed for the final presentation of the _Tools & Environment for Software Development_ course.
 
